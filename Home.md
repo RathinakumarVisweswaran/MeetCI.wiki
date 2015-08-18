@@ -1,6 +1,5 @@
-MeetCI software user giude:
-
-	MeetCI is a software framework for executing MachineLearning and ExpertSystem problems 
+# MeetCI software user giude:
+MeetCI is a software framework for executing MachineLearning and ExpertSystem problems 
 without concerning about library specific implementations. Current version of MeetCI supports 
 Neuroph -JAVA, pyBrain - Python and FANN - C++. The project also includes a middleware module,
 which interacts with the user and delegates the task to the library specific adapter. The adapter
@@ -8,8 +7,9 @@ executes the problem in the chosen library and saves the output (trained model f
 for Expert system problems) in the OUTPUT directory inside the project. Sample datasets and XML problem 
 definitions are provided for evaluation purposes.
 
-Download the project:
-	Download the project from the link "" and store it in your local disc.
+	Download the project:
+
+Download the project from the link "" and store it in your local disc.
 The root directory will be MeetCI, under which the following folders will be present.
 
 C 	- contains the source code/executable files for the C++ module
@@ -26,10 +26,11 @@ TrainingFiles - contains sample datasets for machinelearning and expertsystems
 TestingFiles  - contains sample datasets for testing the machine Learning trained models
 XMLFiles	  - contains the sample XML (problem description) document for evaluation purposes.
 
-	The rest of the files under MeetCI contribute to the Middelware module.
+The rest of the files under MeetCI contribute to the Middelware module.
 	
-Requirements:
-	Once the project is in place, make sure the following language specific requirements are met. 
+	Requirements:
+
+Once the project is in place, make sure the following language specific requirements are met. 
 The main interfacing(middleware) is done in Python and so, the python requirement is mandatory. 
 Java and C++ requirements are optional, based on the need for your use (if you dont want to use 
 Java libraries, you can skip the process for Java).
@@ -44,8 +45,7 @@ requirements for Java:
 	
 requirements for C++:
         
-
-How to run:(written for Windows)
+	How to run:(written for Windows)
 
 Go to the MeetCI (root) directory and open a command prompt for the location.
 The general format of executing the software is given below with user provided data marked between
